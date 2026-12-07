@@ -64,3 +64,6 @@ expense-tracker/
     ├── edit.html
     └── index.html
 ```
+## Demo
+
+[Watch the Expense Tracker demo on YouTube](https://youtu.be/UT9fOfQ6GTA)
