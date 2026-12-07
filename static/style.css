@@ -1,0 +1,142 @@
+/* General page styles */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(39, 38, 38);
+    text-align: center;
+    line-height: 50px;
+    background-color: lightgray;
+    background-image: url("5_123dasa1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Headings */
+h1 {
+    font-size: 4em;
+    font-weight: bold;
+}
+
+/* Form container */
+.card {
+    word-spacing: 10px;
+}
+
+/* Expenses table */
+table {
+    width: 100%;
+    line-height: 1.5;
+    border: 1px solid #c6dfe4;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.55);
+    color: #243b53;
+}
+
+th,
+td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #d7e7eb;
+    text-align: center;
+}
+
+thead {
+    background-color: rgba(220, 236, 240, 0.65);
+}
+
+tbody tr:hover {
+    background-color: rgba(234, 245, 247, 0.7);
+}
+
+tfoot {
+    background-color: rgba(237, 245, 246, 0.65);
+    font-weight: bold;
+}
+
+/* Input fields */
+input {
+    width: 100px;
+    height: 15px;
+    padding: 8px;
+    border: 2px solid gray;
+    border-radius: 8px;
+    background-color: #edf6f8;
+}
+
+/* Category list */
+select {
+    width: 150px;
+    height: 35px;
+    padding: 8px;
+    border: 2px solid gray;
+    border-radius: 8px;
+    background-color: #edf6f8;
+}
+
+/* Buttons */
+button,
+input[type="button"] {
+    height: 40px;
+    padding: 8px 16px;
+    border: 2px solid gray;
+    border-radius: 8px;
+    background-color: #edf6f8;
+    cursor: pointer;
+}
+
+#send {
+    box-sizing: border-box;
+    width: 140px;
+    height: 36px;
+    padding: 0 12px;
+    margin-top: 15px;
+    text-align: center;
+    line-height: normal;
+}
+
+button:hover,
+input[type="button"]:hover {
+    background-color: lightgray;
+}
+
+table button {
+    height: auto;
+    padding: 6px 10px;
+    border: 1px solid #b7cbd2;
+    color: #243b53;
+    background-color: #f7fbfc;
+}
+
+table button:hover {
+    background-color: #deedf1;
+}
+
+.page-title {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 12px 24px;
+    color: #243b53;
+    background-color: rgba(255, 255, 255, 0.55);
+    box-shadow: 0 6px 18px rgba(36, 59, 83, 0.15);
+    text-align: left;
+}
+.page-title span {
+    color: #4f8795;
+}
+
+label {
+    color: #243b53;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+#expense-form.attempted input:invalid,
+#expense-form.attempted select:invalid {
+    border-color: #c62828;
+}
