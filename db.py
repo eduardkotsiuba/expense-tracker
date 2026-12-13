@@ -20,8 +20,6 @@ category  TEXT NOT NULL,
 date  TEXT NOT NULL
 )""")
 
-# c.execute("INSERT INTO expenses (title, amount, category, date) VALUES (?, ?, ?, ?)",
-#          ('appl', 5, 'food', '2026-05-23'))
 db.commit()
 
 db.close()

@@ -1,4 +1,3 @@
-/* General page styles */
 body {
     margin: 0;
     min-height: 100vh;
@@ -13,18 +12,15 @@ body {
     background-repeat: no-repeat;
 }
 
-/* Headings */
 h1 {
     font-size: 4em;
     font-weight: bold;
 }
 
-/* Form container */
 .card {
     word-spacing: 10px;
 }
 
-/* Expenses table */
 table {
     width: 100%;
     line-height: 1.5;
@@ -57,7 +53,6 @@ tfoot {
     font-weight: bold;
 }
 
-/* Input fields */
 input {
     width: 100px;
     height: 15px;
@@ -67,7 +62,6 @@ input {
     background-color: #edf6f8;
 }
 
-/* Category list */
 select {
     width: 150px;
     height: 35px;
@@ -77,7 +71,6 @@ select {
     background-color: #edf6f8;
 }
 
-/* Buttons */
 button,
 input[type="button"] {
     height: 40px;
